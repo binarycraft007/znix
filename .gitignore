@@ -1,0 +1,5 @@
+/deps/
+/zig-out/
+/.zig-cache/
+/result*
+*.log

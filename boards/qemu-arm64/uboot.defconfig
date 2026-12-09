@@ -1,0 +1,12 @@
+CONFIG_CMD_SQUASHFS=y
+CONFIG_FS_SQUASHFS=y
+CONFIG_CMD_EXT4=y
+CONFIG_CMD_FAT=y
+CONFIG_CMD_FS_GENERIC=y
+CONFIG_VIRTIO_BLK=y
+CONFIG_BOOTCOUNT_LIMIT=y
+CONFIG_BOOTCOUNT_ENV=y
+CONFIG_CMD_SETEXPR=y
+CONFIG_USE_BOOTCOMMAND=y
+CONFIG_BOOTCOMMAND="if test -z \"$boot_slot\"; then setenv boot_slot a; fi; if test -z \"$boot_tries\"; then setenv boot_tries 0; fi; if itest $boot_tries -ge 3; then if test \"$boot_slot\" = \"a\"; then setenv boot_slot b; else setenv boot_slot a; fi; setenv boot_tries 0; fi; setexpr boot_tries $boot_tries + 1; saveenv; bootflow scan -lb"
+CONFIG_BOOTDELAY=0

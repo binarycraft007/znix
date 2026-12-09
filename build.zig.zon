@@ -1,0 +1,10 @@
+.{
+    .name = .znix,
+    .version = "0.0.1",
+    .minimum_zig_version = "0.17.1",
+    .paths = .{""},
+    .fingerprint = 0x8d6e502ec5861e4c,
+    .dependencies = .{
+        .translate_c = .{ .path = "deps/translate_c" },
+    },
+}

@@ -1,0 +1,4 @@
+type = process
+command = /bin/gateway --mock-radio
+depends-on = early-setup
+restart = true
